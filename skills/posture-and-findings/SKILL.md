@@ -44,8 +44,8 @@ Three small tool groups answer "what is being reported?":
 
 | Tool | What it does |
 |---|---|
-| `custom_policy_list` | List user-authored custom policies. Composes GET /v2/policy-management/policies with type=Custom; paginates client-side because the endpoint has no page cursor. |
-| `custom_policy_explain` | Read one user-authored custom policy in full: metadata, per-provider statement bodies (AWS / Azure / GCP / OCI), security domains. |
+| `custom_policy_list` | List custom policies: the ones people wrote in Native and the ones Native found in a connected account. |
+| `custom_policy_explain` | Read one custom policy in full: metadata, per-provider statement bodies (AWS / Azure / GCP / OCI / Databricks / MongoDB Atlas), the providers where Native found it, security domains. |
 
 ## CNAPP: the source table
 
